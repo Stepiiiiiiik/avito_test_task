@@ -1,0 +1,7 @@
+numpy==2.3.5
+scipy==1.18.1
+scikit-learn==1.10.0
+catboost==1.2.10
+torch>=2.9.1,<2.11
+transformers==4.57.3
+tokenizers==0.22.2
